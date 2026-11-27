@@ -1,0 +1,7 @@
+model,features,validation_mae,validation_rmse,test_mae,test_rmse,selected_by_validation,selected_peak_hours,selected_peak_test_mae,selected_peak_test_rmse,selected_non_peak_test_mae,selected_non_peak_test_rmse,n_train,n_validation,n_test
+Deep MLP,Calendar + weather,54.275093,77.207329,44.308520,66.521758,True,"8, 13, 16, 17, 18, 19",75.315762,101.529812,33.882713,49.467200,12165,2607,2607
+Deep MLP,Calendar only,61.297763,86.647888,59.864734,90.293276,False,"8, 13, 16, 17, 18, 19",,,,,12165,2607,2607
+Random Forest,Calendar only,60.627119,88.681918,63.871671,99.954645,False,"8, 13, 16, 17, 18, 19",,,,,12165,2607,2607
+Random Forest,Calendar + weather,87.543118,126.224069,54.611700,81.881454,False,"8, 13, 16, 17, 18, 19",,,,,12165,2607,2607
+Linear Regression,Calendar + weather,110.540609,141.519672,94.539296,129.535331,False,"8, 13, 16, 17, 18, 19",,,,,12165,2607,2607
+Linear Regression,Calendar only,115.731565,143.599785,101.173594,138.113145,False,"8, 13, 16, 17, 18, 19",,,,,12165,2607,2607
