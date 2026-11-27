@@ -8,10 +8,10 @@
 
 ## Project Team Members
 
-- Kiran Kadariya: dataset, data processing, and experimental variables
-- Karun K C: experiment procedure
-- Abdul Kabba: models, baseline, and training configuration
-- Ethan Lane: evaluation metrics and result analysis
+- Kiran Kadariya: selected and processed the dataset; defined the experimental variables
+- Karun K C: designed the experiment procedure and chronological data split
+- Abdul Kabba: selected and configured the baseline, regression, and deep-learning models
+- Ethan Lane: selected the evaluation metrics and analyzed the model results
 
 ## Introduction
 
