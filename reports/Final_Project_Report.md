@@ -4,6 +4,8 @@
 
 **Instructor: Maninder Singh — Group 5 — Fall 2026**
 
+**Project repository:** https://github.com/kirankadariya/CSCI-441-541_Project
+
 ## Project Team Members
 
 - Kiran Kadariya: dataset, data processing, and experimental variables
